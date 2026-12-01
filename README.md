@@ -15,6 +15,13 @@ three user interfaces:
 The project demonstrates API development, vector search, RAG orchestration,
 containerization, Kubernetes deployment, and CI/CD with GitHub Actions.
 
+## Web interface
+
+The Streamlit interface lets users upload documents, ingest them into the
+knowledge base, ask questions, and review cited source chunks.
+
+![Screenshot of the Enterprise RAG Chatbot web interface](docs/images/chatbot-ui.png)
+
 ## Key capabilities
 
 - **Grounded answers:** the model receives only retrieved document context and
