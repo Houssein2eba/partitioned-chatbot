@@ -469,3 +469,11 @@ multi-tenant production release:
 
 No license is currently declared in this repository. Add a license before
 reusing or distributing the project outside your organization.
+
+
+## Web interface
+
+Upload documents to the knowledge base, ask questions about their contents, and review answers grounded in the documents. Each response includes source citations, with retrieved passages available to inspect.
+
+<img src="https://github.com/user-attachments/assets/68ded09e-187b-4c08-913a-dd90f2f76d5f" alt="Enterprise RAG Chatbot interface showing a document-grounded answer and citations" width="900">
+
